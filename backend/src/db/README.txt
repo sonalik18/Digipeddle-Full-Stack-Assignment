@@ -1,0 +1,1 @@
+Run npm run migrate before npm run seed. Schema uses InnoDB foreign keys and indexes.
