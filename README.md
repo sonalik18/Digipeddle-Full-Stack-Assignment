@@ -72,14 +72,14 @@ Open the Vite URL shown in the terminal (normally `http://localhost:5173`).
 
 ## Project Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Screenshot 1](screenshots/screen1.png)
 
-### Customer Management
-![Customer Management](screenshots/customers.png)
+![Screenshot 2](screenshots/screen2.png)
 
-### Orders and Payments
-![Orders and Payments](screenshots/orders.png)
+![Screenshot 3](screenshots/screen3.png)
 
-### Reports and Analytics
-![Reports](screenshots/reports.png)
+![Screenshot 4](screenshots/screen4.png)
+
+![Screenshot 5](screenshots/screen5.png)
+
+![Screenshot 6](screenshots/screen6.png)
