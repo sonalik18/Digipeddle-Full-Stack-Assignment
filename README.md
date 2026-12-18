@@ -70,8 +70,16 @@ Open the Vite URL shown in the terminal (normally `http://localhost:5173`).
 - Payment idempotency: send a unique `Idempotency-Key` header. The UI generates one per submission.
 - For production, add authentication, authorization, rate limiting, automated tests and deployment configuration; these are not mandatory in the assignment.
 
-## GitHub submission checklist
-1. Create a GitHub repository.
-2. Push this folder (do not commit `backend/.env`).
-3. Add screenshots of Customer, Orders and Reports screens.
-4. Update this README with your repository URL and any known limitations.
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Customer Management
+![Customer Management](screenshots/customers.png)
+
+### Orders and Payments
+![Orders and Payments](screenshots/orders.png)
+
+### Reports and Analytics
+![Reports](screenshots/reports.png)
